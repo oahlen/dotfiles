@@ -40,7 +40,7 @@ in
     };
 
     programs = {
-      niri.enable = true;
+      umbriel.enable = true;
 
       noctalia = {
         enable = true;

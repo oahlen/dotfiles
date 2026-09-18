@@ -18,6 +18,7 @@
     ./programs/scripts
     ./programs/tmux
     ./programs/vscode
+    ./programs/umbriel
 
     ./programs/bash.nix
     ./programs/bat.nix
