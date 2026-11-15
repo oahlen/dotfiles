@@ -2,10 +2,13 @@
   config,
   lib,
   pkgs,
+  sources,
   ...
 }:
 let
   cfg = config.programs.neovim;
+
+  neovim = pkgs.callPackage "${sources.neovim.src}/package.nix" { };
 
   extraPackages = with pkgs; [
     harper
@@ -19,6 +22,6 @@ in
   options.programs.neovim.enable = lib.mkEnableOption "neovim.";
 
   config = lib.mkIf cfg.enable {
-    home.packages = [ pkgs.customPackages.neovim ] ++ extraPackages;
+    home.packages = [ neovim ] ++ extraPackages;
   };
 }

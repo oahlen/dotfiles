@@ -85,17 +85,7 @@ update: update-pins update-sources
 @playground:
     nix-shell default.nix -A "shells.playground" --command "$SHELL"
 
-# Performs all code checks
-@checks: fmt-nix lint-nix fmt-lua
-
-# Format nix code
-@fmt-nix:
+# Perform linting and formattig tasks
+@lint:
     treefmt
-
-# Lint nix code
-@lint-nix:
     statix check
-
-# Format lua code
-@fmt-lua:
-    stylua .

@@ -6,18 +6,6 @@
   dockerTools,
 }:
 {
-  agentic-nvim = {
-    pname = "agentic-nvim";
-    version = "4750d6ce4298b3018dd67f975a1457afbeeaa09f";
-    src = fetchFromGitHub {
-      owner = "carlos-algms";
-      repo = "agentic.nvim";
-      rev = "4750d6ce4298b3018dd67f975a1457afbeeaa09f";
-      fetchSubmodules = false;
-      sha256 = "sha256-LfjVF0Elq0VQLxO3LQZKjt6IdsK2JvUlW8mw1EeA+Hk=";
-    };
-    date = "2026-11-08";
-  };
   agentic-skills = {
     pname = "agentic-skills";
     version = "fe08fac55cc40f7428abf18e422631fd00f2c2b7";
@@ -29,18 +17,6 @@
       sha256 = "sha256-UowdqBvCJT3tv4wibiODeGi2EI2jChDWxt0w5tbVbL0=";
     };
     date = "2026-06-24";
-  };
-  aurora-nvim = {
-    pname = "aurora-nvim";
-    version = "563100df1b303105b205877b310130352d536006";
-    src = fetchFromGitHub {
-      owner = "oahlen";
-      repo = "aurora.nvim";
-      rev = "563100df1b303105b205877b310130352d536006";
-      fetchSubmodules = false;
-      sha256 = "sha256-n2gqfyMnpu52Q2MMhG5l1OuAnkdaE3VAs2a0pb9BxgA=";
-    };
-    date = "2026-06-30";
   };
   base16-theme = {
     pname = "base16-theme";
@@ -54,6 +30,18 @@
     };
     date = "2026-06-22";
   };
+  neovim = {
+    pname = "neovim";
+    version = "1132656d1b8476b58004a749848c360b587b9c6a";
+    src = fetchFromGitHub {
+      owner = "oahlen";
+      repo = "neovim";
+      rev = "1132656d1b8476b58004a749848c360b587b9c6a";
+      fetchSubmodules = false;
+      sha256 = "sha256-d8nfwKmfXcazorZc4p8fcjhwlzVwAt0k5KX3QOmeD3E=";
+    };
+    date = "2026-11-15";
+  };
   nixGL = {
     pname = "nixGL";
     version = "4306ae1d15adf3d386f1462b330d4f2648404711";
@@ -65,17 +53,5 @@
       sha256 = "sha256-c263mBFrDLv2/sguzQeKL99aJ4PkCdcUzcAuA5Cpzjo=";
     };
     date = "2026-11-04";
-  };
-  shellcheck-nvim = {
-    pname = "shellcheck-nvim";
-    version = "ee40e705ea61a4d790907c93cd01cc52480351fa";
-    src = fetchFromGitHub {
-      owner = "pablos123";
-      repo = "shellcheck.nvim";
-      rev = "ee40e705ea61a4d790907c93cd01cc52480351fa";
-      fetchSubmodules = false;
-      sha256 = "sha256-1rfEtD+II1uh6cn/dBxwGKxNFUwgoKXWtcJHIi6ydy4=";
-    };
-    date = "2025-04-07";
   };
 }
