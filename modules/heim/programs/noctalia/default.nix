@@ -15,6 +15,12 @@ let
     _: lib.mapAttrs (_: variant: mkPalette { inherit variant; })
   ) config.colorschemes;
 
+  toggle-theme-mode = pkgs.writeShellScriptBin "toggle-theme-mode" ''
+    set -euo pipefail
+    noctalia msg theme-mode-toggle
+    heim-activate --variant "$(noctalia msg theme-mode-get)"
+  '';
+
   conf = {
     bar.default = {
       center = [
@@ -116,6 +122,7 @@ in
   options.programs.noctalia.enable = lib.mkEnableOption "noctalia.";
 
   config = lib.mkIf cfg.enable {
+    home.packages = [ toggle-theme-mode ];
 
     xdg.config.files = {
       "noctalia/config.toml".source = toml.generate "config.toml" conf;
