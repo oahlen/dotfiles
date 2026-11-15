@@ -1,12 +1,5 @@
-{
-  pkgs,
-  sources,
-}:
+{ lib }:
 let
-  src = sources.aurora-nvim.src;
-  dark-palette = builtins.fromJSON (builtins.readFile "${src}/aurora-dark-palette.json");
-  light-palette = builtins.fromJSON (builtins.readFile "${src}/aurora-light-palette.json");
-
   mkTheme =
     palette: with palette; {
       foreground = fg1;
@@ -53,10 +46,12 @@ let
         deleted_bg = diff_delete_bg;
       };
 
-      overview = dark-palette.statusline_bg;
+      overview = palette.statusline_bg;
     };
+
+  readPalette = path: builtins.fromJSON (builtins.readFile path);
 in
-{
-  dark = mkTheme dark-palette;
-  light = mkTheme light-palette;
-}
+lib.mapAttrs (name: _: {
+  dark = mkTheme (readPalette ./${name}/dark-palette.json);
+  light = mkTheme (readPalette ./${name}/light-palette.json);
+}) (lib.filterAttrs (_: type: type == "directory") (builtins.readDir ./.))
