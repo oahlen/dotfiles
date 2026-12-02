@@ -54,7 +54,10 @@
 
     settings = {
       auto-optimise-store = true;
-      experimental-features = "nix-command flakes";
+      experimental-features = [
+        "nix-command"
+        "flakes"
+      ];
       flake-registry = "";
       use-xdg-base-directories = true;
     };
@@ -73,9 +76,7 @@
   };
 
   # Systemd settings
-  services.journald.extraConfig = ''
-    SystemMaxUse=100M
-  '';
+  services.journald.settings.Journal.SystemMaxUse = "100M";
 
   environment = {
     variables.NIX_PATH = lib.mkForce "nixpkgs=${builtins.storePath pkgs.path}";
