@@ -30,6 +30,8 @@ in
             keyboard = {
               layout = "us";
             };
+
+            output.scale = 1.0;
           };
         };
       };
