@@ -29,11 +29,11 @@ Personal Nix dotfiles: NixOS hosts + home-manager-alternative [heim](https://git
 - `just update` — bump pins and sources, then evaluate every host and home
 - `just update-pins` — `npins update` (bump flake-less inputs)
 - `just update-sources` — regenerate `sources/generated.*` via nvfetcher
-- `just checks` — `treefmt` (nix) + `statix check` + `stylua` (lua)
+- `just lint` — `treefmt` (nix) + `statix check` + `stylua` (lua)
 
 ## Conventions
 
 - No `flake.nix`/`flake.lock` — all pinning is npins (`npins/sources.json`) + nvfetcher (`sources/generated.json`) for non-nix fetches (e.g. plugins)
 - Modules follow the `features` (small toggle) vs `profiles` (composition of features per host role) split — put new host-agnostic options in `features/`, wire them up in a `profiles/*.nix`
 - Custom packages go under `packages/<name>/default.nix`, exported via `pkgs.customPackages` (see `packages/default.nix`)
-- Run `just checks` before committing Nix changes
+- Run `just lint` before committing Nix changes
