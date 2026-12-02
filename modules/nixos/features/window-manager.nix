@@ -22,11 +22,11 @@ in
           enable = true;
 
           settings = {
-
             cursor = {
               size = 24;
               theme = "Adwaita";
             };
+
             keyboard = {
               layout = "us";
             };
@@ -35,7 +35,6 @@ in
       };
 
       dbus.enable = true;
-      noctalia.enable = true;
     };
 
     programs = {
