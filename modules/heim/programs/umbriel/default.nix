@@ -72,7 +72,7 @@ let
 
     keybinds = {
       # Applications and session
-      "Mod+Return" = "spawn foot";
+      "Mod+Return" = "spawn ghostty";
       "Mod+D" = "spawn noctalia msg panel-open launcher";
       "Mod+S" = "spawn noctalia msg panel-toggle session";
       "Mod+Shift+C" = "spawn hyprpicker -a";
@@ -198,8 +198,8 @@ let
       # Sizing
       "Mod+R" = "window-cycle-primary-extent";
       "Mod+Shift+R" = "window-cycle-primary-extent-back";
-      "Mod+F" = "window-toggle-fullscreen";
-      "Mod+Ctrl+F" = "window-toggle-maximize";
+      "Mod+F" = "window-toggle-maximize";
+      "Mod+Shift+F" = "window-toggle-fullscreen";
       "Mod+C" = "column-center";
 
       "Mod+Minus" = "window-modify-primary-extent -0.1";

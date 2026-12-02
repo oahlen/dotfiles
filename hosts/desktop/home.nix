@@ -14,7 +14,16 @@
   };
 
   programs = {
-    umbriel.settings.output.DP-2.vrr = "fullscreen";
+    umbriel.settings.window_rule = [
+      {
+        match.app_id = "\\.[eE][xX][eE]$";
+        vrr = "fullscreen";
+      }
+      {
+        match.content_type = "game";
+        vrr = "fullscreen";
+      }
+    ];
 
     rbw.enable = true;
   };
