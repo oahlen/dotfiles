@@ -39,7 +39,7 @@ let
       };
 
       focus = {
-        follows_mouse = true;
+        follows_mouse = "sloppy";
         follows_mouse_max_scroll = 0.0;
       };
     };
@@ -72,52 +72,54 @@ let
 
     keybinds = {
       # Applications and session
-      "Mod+Return" = "spawn:foot";
-      "Mod+D" = "spawn:noctalia msg panel-open launcher";
-      "Mod+S" = "spawn:noctalia msg panel-toggle session";
-      "Mod+Shift+C" = "spawn:hyprpicker -a";
-      "Mod+P" = "spawn:launch-terminal password-picker";
-      "Mod+B" = "spawn:noctalia msg bar-toggle";
-      "Super+Alt+L" = "spawn:noctalia msg session lock";
+      "Mod+Return" = "spawn foot";
+      "Mod+D" = "spawn noctalia msg panel-open launcher";
+      "Mod+S" = "spawn noctalia msg panel-toggle session";
+      "Mod+Shift+C" = "spawn hyprpicker -a";
+      "Mod+P" = "spawn launch-terminal password-picker";
+      "Mod+B" = "spawn noctalia msg bar-toggle";
+      "Super+Alt+L" = "spawn noctalia msg session lock";
 
       "XF86MonBrightnessUp" = {
-        action = "spawn:noctalia msg brightness-up";
+        action = "spawn noctalia msg brightness-up";
         allow_when_locked = true;
       };
       "XF86MonBrightnessDown" = {
-        action = "spawn:noctalia msg brightness-down";
+        action = "spawn noctalia msg brightness-down";
         allow_when_locked = true;
       };
       "XF86AudioRaiseVolume" = {
-        action = "spawn:noctalia msg volume-up 1";
+        action = "spawn noctalia msg volume-up 1";
         allow_when_locked = true;
       };
       "XF86AudioLowerVolume" = {
-        action = "spawn:noctalia msg volume-down 1";
+        action = "spawn noctalia msg volume-down 1";
         allow_when_locked = true;
       };
       "XF86AudioMute" = {
-        action = "spawn:noctalia msg volume-mute";
+        action = "spawn noctalia msg volume-mute";
         allow_when_locked = true;
+        repeat = false;
       };
       "XF86AudioMicMute" = {
-        action = "spawn:noctalia msg mic-mute";
+        action = "spawn noctalia msg mic-mute";
         allow_when_locked = true;
       };
       "XF86AudioPlay" = {
-        action = "spawn:noctalia msg media play";
+        action = "spawn noctalia msg media toggle";
         allow_when_locked = true;
+        repeat = false;
       };
       "XF86AudioPause" = {
-        action = "spawn:noctalia msg media pause";
+        action = "spawn noctalia msg media pause";
         allow_when_locked = true;
       };
       "XF86AudioNext" = {
-        action = "spawn:noctalia msg media next";
+        action = "spawn noctalia msg media next";
         allow_when_locked = true;
       };
       "XF86AudioPrev" = {
-        action = "spawn:noctalia msg media previous";
+        action = "spawn noctalia msg media previous";
         allow_when_locked = true;
       };
 
@@ -166,25 +168,25 @@ let
       "Mod+WheelDown" = "workspace-next";
       "Mod+WheelUp" = "workspace-previous";
 
-      "Mod+1" = "workspace-switch:1";
-      "Mod+2" = "workspace-switch:2";
-      "Mod+3" = "workspace-switch:3";
-      "Mod+4" = "workspace-switch:4";
-      "Mod+5" = "workspace-switch:5";
-      "Mod+6" = "workspace-switch:6";
-      "Mod+7" = "workspace-switch:7";
-      "Mod+8" = "workspace-switch:8";
-      "Mod+9" = "workspace-switch:9";
+      "Mod+1" = "workspace-switch 1";
+      "Mod+2" = "workspace-switch 2";
+      "Mod+3" = "workspace-switch 3";
+      "Mod+4" = "workspace-switch 4";
+      "Mod+5" = "workspace-switch 5";
+      "Mod+6" = "workspace-switch 6";
+      "Mod+7" = "workspace-switch 7";
+      "Mod+8" = "workspace-switch 8";
+      "Mod+9" = "workspace-switch 9";
 
-      "Mod+Shift+1" = "window-move-to-workspace:1";
-      "Mod+Shift+2" = "window-move-to-workspace:2";
-      "Mod+Shift+3" = "window-move-to-workspace:3";
-      "Mod+Shift+4" = "window-move-to-workspace:4";
-      "Mod+Shift+5" = "window-move-to-workspace:5";
-      "Mod+Shift+6" = "window-move-to-workspace:6";
-      "Mod+Shift+7" = "window-move-to-workspace:7";
-      "Mod+Shift+8" = "window-move-to-workspace:8";
-      "Mod+Shift+9" = "window-move-to-workspace:9";
+      "Mod+Shift+1" = "window-move-to-workspace 1";
+      "Mod+Shift+2" = "window-move-to-workspace 2";
+      "Mod+Shift+3" = "window-move-to-workspace 3";
+      "Mod+Shift+4" = "window-move-to-workspace 4";
+      "Mod+Shift+5" = "window-move-to-workspace 5";
+      "Mod+Shift+6" = "window-move-to-workspace 6";
+      "Mod+Shift+7" = "window-move-to-workspace 7";
+      "Mod+Shift+8" = "window-move-to-workspace 8";
+      "Mod+Shift+9" = "window-move-to-workspace 9";
 
       "Mod+Tab" = "workspace-next";
       "Mod+Shift+Tab" = "workspace-previous";
@@ -200,10 +202,10 @@ let
       "Mod+Ctrl+F" = "window-toggle-maximize";
       "Mod+C" = "column-center";
 
-      "Mod+Minus" = "window-modify-primary-extent:-0.1";
-      "Mod+Equal" = "window-modify-primary-extent:0.1";
-      "Mod+Shift+Minus" = "window-modify-secondary-extent:-0.1";
-      "Mod+Shift+Equal" = "window-modify-secondary-extent:0.1";
+      "Mod+Minus" = "window-modify-primary-extent -0.1";
+      "Mod+Equal" = "window-modify-primary-extent 0.1";
+      "Mod+Shift+Minus" = "window-modify-secondary-extent -0.1";
+      "Mod+Shift+Equal" = "window-modify-secondary-extent 0.1";
 
       # Floating
       "Mod+V" = "window-toggle-floating";

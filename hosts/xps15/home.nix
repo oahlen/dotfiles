@@ -1,14 +1,14 @@
 { pkgs, ... }:
 let
   set-resolution-2k = pkgs.writeShellScriptBin "set-resolution-2k" ''
-    niri msg output eDP-1 custom-mode 1920x1200@60
-    niri msg output eDP-1 scale 1
+    umbriel config set output.eDP-1.mode 1920x1200@60
+    umbriel config set output.eDP-1.scale 1.0
     notify-send "Monitor" "Resolution set 1920x1200\nScaling set to 1.0"
   '';
 
   set-resolution-4k = pkgs.writeShellScriptBin "set-resolution-4k" ''
-    niri msg output eDP-1 mode 3840x2400@60
-    niri msg output eDP-1 scale 2
+    umbriel config set output.eDP-1.mode 3840x2400@60
+    umbriel config set output.eDP-1.scale 2.0
     notify-send "Monitor" "Resolution set 3840x2400\nScaling set to 2.0"
   '';
 in
@@ -22,11 +22,7 @@ in
   };
 
   programs = {
-    niri.extraConfig = ''
-      output "eDP-1" {
-          scale 2.0
-      }
-    '';
+    umbriel.settings.output.eDP-1.scale = 2.0;
 
     rbw.enable = true;
   };

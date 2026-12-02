@@ -12,8 +12,3 @@ src.branch = "main"
 src.git = "https://github.com/oahlen/neovim"
 fetch.github = "oahlen/neovim"
 src.branch = "main"
-
-[nixGL]
-src.git = "https://github.com/nix-community/nixGL"
-fetch.github = "nix-community/nixGL"
-src.branch = "main"

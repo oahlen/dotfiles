@@ -21,8 +21,8 @@ in
   config = lib.mkIf cfg.enable {
     programs = {
       ghostty.enable = true;
-      niri.enable = true;
       noctalia.enable = true;
+      umbriel.enable = true;
     };
 
     home = {

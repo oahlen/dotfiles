@@ -13,7 +13,6 @@
     ./profiles/wsl.nix
 
     ./programs/ideavim
-    ./programs/niri
     ./programs/noctalia
     ./programs/scripts
     ./programs/tmux

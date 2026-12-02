@@ -14,11 +14,7 @@
   };
 
   programs = {
-    niri.extraConfig = ''
-      output "DP-2" {
-          variable-refresh-rate on-demand=true
-      }
-    '';
+    umbriel.settings.output.DP-2.vrr = "fullscreen";
 
     rbw.enable = true;
   };

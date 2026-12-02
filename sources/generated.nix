@@ -42,16 +42,4 @@
     };
     date = "2026-11-15";
   };
-  nixGL = {
-    pname = "nixGL";
-    version = "4306ae1d15adf3d386f1462b330d4f2648404711";
-    src = fetchFromGitHub {
-      owner = "nix-community";
-      repo = "nixGL";
-      rev = "4306ae1d15adf3d386f1462b330d4f2648404711";
-      fetchSubmodules = false;
-      sha256 = "sha256-c263mBFrDLv2/sguzQeKL99aJ4PkCdcUzcAuA5Cpzjo=";
-    };
-    date = "2026-11-04";
-  };
 }
