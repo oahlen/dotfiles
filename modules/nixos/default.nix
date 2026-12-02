@@ -22,7 +22,6 @@
     ./profiles/work.nix
 
     ./services/nix-gc-user.nix
-    ./services/noctalia.nix
 
     ./options.nix
     ./settings.nix

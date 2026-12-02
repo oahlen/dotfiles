@@ -10,16 +10,6 @@ in
   options.features.window-manager.enable = lib.mkEnableOption "the preferred window manager and related desktop components.";
 
   config = lib.mkIf cfg.enable {
-    wayland.systemd.target = "niri-session.target";
-
-    systemd.user.targets.niri-session = {
-      description = "niri compositor session";
-      documentation = [ "man:systemd.special(7)" ];
-      bindsTo = [ "graphical-session.target" ];
-      wants = [ "graphical-session-pre.target" ];
-      after = [ "graphical-session-pre.target" ];
-    };
-
     users.groups = {
       audio.members = config.primaryUsers;
       networkmanager.members = config.primaryUsers;
@@ -28,8 +18,20 @@ in
 
     services = {
       displayManager = {
-        gdm.enable = true;
-        defaultSession = lib.mkDefault "niri";
+        noctalia-greeter = {
+          enable = true;
+
+          settings = {
+
+            cursor = {
+              size = 24;
+              theme = "Adwaita";
+            };
+            keyboard = {
+              layout = "us";
+            };
+          };
+        };
       };
 
       dbus.enable = true;
@@ -38,6 +40,11 @@ in
 
     programs = {
       niri.enable = true;
+
+      noctalia = {
+        enable = true;
+        systemd.enable = true;
+      };
     };
   };
 }
