@@ -17,12 +17,12 @@ in
       browser.enable = true;
       fonts.enable = true;
       ssd.enable = true;
-      wayland.enable = true;
     };
 
     hardware.bluetooth.enable = true;
 
     networking.networkmanager.enable = true;
+    users.groups.networkmanager.members = config.primaryUsers;
 
     services = {
       gvfs.enable = true;

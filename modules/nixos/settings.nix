@@ -81,6 +81,8 @@
   environment = {
     variables.NIX_PATH = lib.mkForce "nixpkgs=${builtins.storePath pkgs.path}";
 
+    sessionVariables.NIXOS_OZONE_WL = "1";
+
     systemPackages = with pkgs; [
       curl
       just # For running tasks in dotfiles

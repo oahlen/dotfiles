@@ -13,7 +13,6 @@
     ./features/syncthing.nix
     ./features/tailscale.nix
     ./features/virtualisation.nix
-    ./features/wayland.nix
     ./features/window-manager.nix
     ./features/yubikey.nix
 
