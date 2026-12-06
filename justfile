@@ -85,7 +85,7 @@ update: update-pins update-sources
 @playground:
     nix-shell default.nix -A "shells.playground" --command "$SHELL"
 
-# Perform linting and formattig tasks
+# Perform linting and formatting
 @lint:
-    treefmt
     statix check
+    treefmt
