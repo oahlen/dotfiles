@@ -38,9 +38,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "19eb02cc7a00a44d6643fce2334ffbc93ef719fe",
-      "url": "https://github.com/oahlen/nix-heim/archive/19eb02cc7a00a44d6643fce2334ffbc93ef719fe.tar.gz",
-      "hash": "sha256-11AZwws0MyENWiE443T7DAigwYrusarF/bFgjoYq0pE="
+      "revision": "cab0829ca241e304db0a78b4a8d63e089b96b312",
+      "url": "https://github.com/oahlen/nix-heim/archive/cab0829ca241e304db0a78b4a8d63e089b96b312.tar.gz",
+      "hash": "sha256-hy4XrR7TnPzemqLq6iuYMWbgQPqQ43EqlMCTKCe73dE="
     },
     "nixos-unstable": {
       "type": "Channel",
