@@ -24,12 +24,11 @@
         vrr = "fullscreen";
       }
     ];
-
-    rbw.enable = true;
   };
 
   home = {
     packages = with pkgs; [
+      bitwarden-cli
       customPackages.hytale-launcher
       keepassxc
       pastel

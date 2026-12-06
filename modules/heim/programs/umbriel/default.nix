@@ -77,7 +77,6 @@ let
       "Mod+D" = "spawn noctalia msg panel-open launcher";
       "Mod+S" = "spawn noctalia msg panel-toggle session";
       "Mod+Shift+C" = "spawn hyprpicker -a";
-      "Mod+P" = "spawn launch-terminal password-picker";
       "Mod+B" = "spawn noctalia msg bar-toggle";
       "Super+Alt+L" = "spawn noctalia msg session lock";
 
@@ -222,14 +221,6 @@ let
     };
 
     window_rule = [
-      {
-        match.app_id = "^(nm-connection-editor|password-picker|pavucontrol)$";
-        default_floating = true;
-        default_floating_size_px = {
-          width = 1280;
-          height = 720;
-        };
-      }
       {
         match.app_id = "^dev.noctalia.Noctalia$";
         default_floating = true;

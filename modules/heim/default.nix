@@ -32,7 +32,6 @@
     ./programs/gitui.nix
     ./programs/goose.nix
     ./programs/neovim.nix
-    ./programs/rbw.nix
     ./programs/ripgrep.nix
     ./programs/windows-terminal.nix
     ./programs/yazi.nix
