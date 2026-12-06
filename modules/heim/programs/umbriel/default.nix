@@ -286,12 +286,12 @@ in
 
       "umbriel/theme.toml".variants = {
         dark = {
-          text = builtins.readFile (toml.generate "theme.toml" (mkTheme config.colors.dark));
+          source = toml.generate "theme.toml" (mkTheme config.colors.dark);
           default = config.colorscheme.default == "dark";
         };
 
         light = {
-          text = builtins.readFile (toml.generate "theme.toml" (mkTheme config.colors.light));
+          source = toml.generate "theme.toml" (mkTheme config.colors.light);
           default = config.colorscheme.default == "light";
         };
       };
