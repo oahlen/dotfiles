@@ -46,6 +46,7 @@ let
       read = [
         "~/.agents"
         "~/dotfiles" # Some config files can link back here
+        "~/repos"
       ];
       write = [ ];
     };
