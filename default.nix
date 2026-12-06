@@ -34,7 +34,7 @@ let
       ++ modules
     );
 
-  mkWslHost =
+  _mkWslHost =
     modules:
     pkgs.nixos (
       [
@@ -76,7 +76,7 @@ in
 {
   hosts = {
     desktop = mkHost [ ./hosts/desktop/configuration.nix ];
-    nixos = mkWslHost [ ./hosts/wsl/configuration.nix ];
+    # nixos = mkWslHost [ ./hosts/wsl/configuration.nix ];
     xps15 = mkHost [ ./hosts/xps15/configuration.nix ];
   };
 
@@ -85,7 +85,7 @@ in
   homes = {
     desktop = mkHome [ ./hosts/desktop/home.nix ];
     mac = mkHome [ ./hosts/mac/home.nix ];
-    # nixos = mkHome [ ./hosts/wsl/home.nix ];
+    nixos = mkHome [ ./hosts/wsl/home.nix ];
     xps15 = mkHome [ ./hosts/xps15/home.nix ];
   }
   // {
