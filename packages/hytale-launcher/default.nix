@@ -130,21 +130,13 @@ let
 
   # Fetch the Hytale icon
   hytaleIcon = fetchurl {
-    url = "https://hytale.com/images/favicon.ico";
-    hash = "sha256-eniMb/wct+vjtzXF2z8Z1XPBmwabjV8RCDyd8J1QLT0=";
+    url = "https://hytale.com/images/apple-touch-icon.png";
+    hash = "sha256-di1FLWYc9NE9C0pNi420uAOj9RR+MbCjAjZguw9YqDs=";
   };
 
-  # Convert ico to png for better compatibility
-  hytaleIconPng =
-    runCommand "hytale-launcher-icon"
-      {
-        nativeBuildInputs = [ pkgs.imagemagick ];
-      }
-      ''
-        mkdir -p $out
-        # Extract the largest icon from the ico file and convert to png
-        convert ${hytaleIcon} -thumbnail 256x256 -alpha on -background none -flatten $out/hytale-launcher.png
-      '';
+  hytaleIconPng = runCommand "hytale-launcher-icon" { } ''
+    install -Dm644 ${hytaleIcon} $out/hytale-launcher.png
+  '';
 
   # Final package with desktop integration
   hytale-launcher = symlinkJoin {
