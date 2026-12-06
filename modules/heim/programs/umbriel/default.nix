@@ -75,6 +75,7 @@ let
       # Applications and session
       "Mod+Return" = "spawn ghostty";
       "Mod+D" = "spawn noctalia msg panel-open launcher";
+      "Mod+P" = "spawn noctalia msg panel-open launcher '/bw '";
       "Mod+S" = "spawn noctalia msg panel-toggle session";
       "Mod+Shift+C" = "spawn hyprpicker -a";
       "Mod+B" = "spawn noctalia msg bar-toggle";
