@@ -45,6 +45,3 @@ jobs:
 
       - name: Check formatting
         run: nix-shell --run 'treefmt --fail-on-change --no-cache'
-
-      - name: Check lua formatting
-        run: nix-shell --run 'stylua --check .'

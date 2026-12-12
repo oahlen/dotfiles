@@ -17,6 +17,5 @@ pkgs.mkShell {
     nixfmt-tree
     npins
     statix
-    stylua
   ];
 }
