@@ -12,6 +12,7 @@ lib.mkIf (cfg.vms != [ ]) {
   # networkd only manages the tap links, NetworkManager keeps the rest
   systemd.network = {
     enable = true;
+    wait-online.enable = false;
 
     networks = lib.listToAttrs (
       map (
