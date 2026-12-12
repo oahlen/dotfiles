@@ -1,16 +1,13 @@
 {
+  goose-cli,
   lib,
-  pkgs-unstable,
+  nono,
   symlinkJoin,
   writeShellScriptBin,
   writeText,
   ...
 }:
 let
-  inherit (pkgs-unstable)
-    goose-cli
-    nono
-    ;
 
   # Custom goose sandbox wrapper
   # Policy reference https://github.com/nolabs-ai/nono/blob/main/crates/nono-cli/data/policy.json

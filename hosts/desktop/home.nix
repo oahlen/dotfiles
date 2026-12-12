@@ -1,8 +1,4 @@
-{
-  pkgs,
-  pkgs-unstable,
-  ...
-}:
+{ pkgs, ... }:
 {
   profiles = {
     desktop.enable = true;
@@ -33,8 +29,8 @@
       keepassxc
       pastel
       pinta
-      pkgs-unstable.tutanota-desktop
       spotify
+      tutanota-desktop
     ];
   };
 }

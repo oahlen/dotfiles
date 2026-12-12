@@ -3,10 +3,6 @@ let
 
   sources = pkgs.callPackage ./sources/generated.nix { };
 
-  pkgs-unstable = import pins.nixos-unstable {
-    config.allowUnfree = true;
-  };
-
   pkgs = import pins.nixpkgs {
     config.allowUnfree = true;
 
@@ -14,7 +10,7 @@ let
       (final: prev: {
         customPackages = import ./packages {
           pkgs = final;
-          inherit pkgs-unstable sources;
+          inherit sources;
         };
       })
     ];
@@ -29,19 +25,19 @@ let
         ./modules/nixos
         ./modules/microvm/host.nix
         "${pins.microvm}/nixos-modules/host"
-        { _module.args = { inherit pkgs-unstable sources vms; }; }
+        { _module.args = { inherit sources vms; }; }
       ]
       ++ modules
     );
 
-  _mkWslHost =
+  mkWslHost =
     modules:
     pkgs.nixos (
       [
         ./modules/nixos
         ./modules/wsl
         "${pins.NixOS-WSL}/modules"
-        { _module.args = { inherit pkgs-unstable sources; }; }
+        { _module.args = { inherit sources; }; }
       ]
       ++ modules
     );
@@ -53,7 +49,7 @@ let
         ./modules/nixos
         ./modules/microvm/guest.nix
         "${pins.microvm}/nixos-modules/microvm"
-        { _module.args = { inherit pkgs-unstable sources; }; }
+        { _module.args = { inherit sources; }; }
       ]
       ++ modules
     );
@@ -68,7 +64,7 @@ let
     heim pkgs {
       modules = [
         ./modules/heim
-        { _module.args = { inherit pkgs-unstable sources; }; }
+        { _module.args = { inherit sources; }; }
       ]
       ++ modules;
     };
@@ -76,7 +72,7 @@ in
 {
   hosts = {
     desktop = mkHost [ ./hosts/desktop/configuration.nix ];
-    # nixos = mkWslHost [ ./hosts/wsl/configuration.nix ];
+    nixos = mkWslHost [ ./hosts/wsl/configuration.nix ];
     xps15 = mkHost [ ./hosts/xps15/configuration.nix ];
   };
 

@@ -11,10 +11,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "2605.7.2",
-      "revision": "add6b01c7ca72240046b5d541a74845423f1ee35",
-      "url": "https://api.github.com/repos/nix-community/NixOS-WSL/tarball/refs/tags/2605.7.2",
-      "hash": "sha256-pVadZqLm8RJcwLuDzJm7d2KO6e+RHPpIa/2qdqtn+B4="
+      "version": "2611.7.3",
+      "revision": "bd3c54998610e86ff6531b879fb8d70b6cfda271",
+      "url": "https://api.github.com/repos/nix-community/NixOS-WSL/tarball/refs/tags/2611.7.3",
+      "hash": "sha256-+V15lOCQ1fD8GX5Q8o+tsCjACHNgODwRrydpHY5HMII="
     },
     "microvm": {
       "type": "Git",
@@ -42,19 +42,12 @@
       "url": "https://github.com/oahlen/nix-heim/archive/cab0829ca241e304db0a78b4a8d63e089b96b312.tar.gz",
       "hash": "sha256-hy4XrR7TnPzemqLq6iuYMWbgQPqQ43EqlMCTKCe73dE="
     },
-    "nixos-unstable": {
+    "nixpkgs": {
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.xz",
-      "hash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4="
-    },
-    "nixpkgs": {
-      "type": "Channel",
-      "name": "nixos-26.11",
-      "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/26.11/nixos-26.11.937.dd3cfcafd316/nixexprs.tar.xz",
-      "hash": "sha256-kTFKIqEYYC5XSV9vsMic8DpG/0cu+c0KPrglSt/AA0E="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.xz",
+      "hash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk="
     }
   },
   "version": 8
