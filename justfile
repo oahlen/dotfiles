@@ -12,18 +12,9 @@ help:
 @date:
     curl -sIL "$(jq -r '.pins.nixpkgs.url' npins/sources.json)" | sed -n 's/^last-modified: //Ip'
 
-# Update pins and sources
-update: update-pins update-sources
-
 # Update pins to the latest version
-@update-pins:
+@update:
     npins update
-
-# Update sources to the latest version
-@update-sources:
-    nvfetcher -o sources
-    jq '.' sources/generated.json > sources/generated.json.tmp
-    mv sources/generated.json.tmp sources/generated.json
 
 # Evaluate the specified host configuration without building
 @check-host host:

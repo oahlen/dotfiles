@@ -1,7 +1,7 @@
 {
-  pkgs,
+  formats,
+  nix,
   runCommand,
-  ...
 }:
 let
   settings = {
@@ -27,9 +27,9 @@ let
     use-xdg-base-directories = true;
   };
 
-  format = pkgs.formats.nixConf {
-    inherit (pkgs.nix) version;
-    package = pkgs.nix;
+  format = formats.nixConf {
+    inherit (nix) version;
+    package = nix;
   };
 
   text = format.generate "nix.conf" settings;

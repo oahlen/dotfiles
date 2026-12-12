@@ -1,7 +1,6 @@
 {
   fishPlugins,
   wrapFish,
-  ...
 }:
 let
   configPlugin = fishPlugins.buildFishPlugin {

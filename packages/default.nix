@@ -1,10 +1,10 @@
-{ pkgs, sources }:
+{ pkgs }:
 let
   entries = builtins.readDir ./.;
   dirs = builtins.filter (name: entries.${name} == "directory") (builtins.attrNames entries);
   mkAttr = name: {
     inherit name;
-    value = pkgs.callPackage ./${name} { inherit sources; };
+    value = pkgs.callPackage ./${name} { };
   };
 in
 builtins.listToAttrs (map mkAttr dirs)

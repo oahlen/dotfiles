@@ -28,7 +28,6 @@ in
         nix-search-cli
         nix-tree
         npins
-        nvfetcher
         statix
         stylua
         tokei
@@ -36,7 +35,7 @@ in
       ];
 
       files = {
-        ".agents/skills".source = "${sources.agentic-skills.src}/skills";
+        ".agents/skills".source = "${sources.agentic-skills}/skills";
       };
 
       sessionVariables = {

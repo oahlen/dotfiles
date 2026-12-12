@@ -22,7 +22,7 @@ in
         --theme=base16
       '';
 
-      "bat/themes/base16.tmTheme".source = "${sources.base16-theme.src}/base16.tmTheme";
+      "bat/themes/base16.tmTheme".source = "${sources.base16-theme}/base16.tmTheme";
     };
 
     activationHooks = [ "bat cache --build" ];

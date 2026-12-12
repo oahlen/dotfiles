@@ -8,7 +8,7 @@
 let
   cfg = config.programs.neovim;
 
-  neovim = pkgs.callPackage "${sources.neovim.src}/package.nix" { };
+  neovim = pkgs.callPackage "${sources.neovim}/package.nix" { };
 
   extraPackages = with pkgs; [
     harper

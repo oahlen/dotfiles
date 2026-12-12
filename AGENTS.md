@@ -12,7 +12,6 @@ Personal Nix dotfiles: NixOS hosts + home-manager-alternative [heim](https://git
 - `modules/nixos/` — NixOS modules: `features/` (toggleable units), `profiles/` (host classes: desktop/laptop/wsl/work), `services/`
 - `modules/heim/` — user-level modules: `features/`, `profiles/`, `programs/` (per-program configs)
 - `packages/` — custom package derivations, exposed via overlay `customPackages`
-- `sources/` — nvfetcher-managed fetched sources (`generated.nix`/`.json`), separate from npins
 - `shells/` — `nix-shell` dev environments (dotnet, java, python, rust, fhs, playground)
 - `templates/` — plain config file templates (not Nix)
 
@@ -26,14 +25,12 @@ Personal Nix dotfiles: NixOS hosts + home-manager-alternative [heim](https://git
 - `just home-switch` / `just home-install` / `just manifest` — apply/build heim home config
 - `just build <pkg>` / `just run <pkg>` — build/run from `packages.<pkg>`
 - `just shell <name>` — enter a dev shell from `shells/`
-- `just update` — bump pins and sources, then evaluate every host and home
-- `just update-pins` — `npins update` (bump flake-less inputs)
-- `just update-sources` — regenerate `sources/generated.*` via nvfetcher
+- `just update` — bump all pins (`npins update`)
 - `just lint` — `treefmt` (nix) + `statix check` + `stylua` (lua)
 
 ## Conventions
 
-- No `flake.nix`/`flake.lock` — all pinning is npins (`npins/sources.json`) + nvfetcher (`sources/generated.json`) for non-nix fetches (e.g. plugins)
+- No `flake.nix`/`flake.lock` — all pinning is npins (`npins/sources.json`).
 - Modules follow the `features` (small toggle) vs `profiles` (composition of features per host role) split — put new host-agnostic options in `features/`, wire them up in a `profiles/*.nix`
 - Custom packages go under `packages/<name>/default.nix`, exported via `pkgs.customPackages` (see `packages/default.nix`)
 - Run `just lint` before committing Nix changes

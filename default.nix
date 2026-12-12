@@ -1,17 +1,18 @@
 let
   pins = import ./npins;
 
-  sources = pkgs.callPackage ./sources/generated.nix { };
+  sources = {
+    agentic-skills = pins.agentic-skills { inherit pkgs; };
+    base16-theme = pins.base16-theme { inherit pkgs; };
+    inherit (pins) neovim; # Avoids IFD
+  };
 
   pkgs = import pins.nixpkgs {
     config.allowUnfree = true;
 
     overlays = [
       (final: prev: {
-        customPackages = import ./packages {
-          pkgs = final;
-          inherit sources;
-        };
+        customPackages = import ./packages { pkgs = final; };
       })
     ];
   };

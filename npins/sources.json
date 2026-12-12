@@ -16,6 +16,32 @@
       "url": "https://api.github.com/repos/nix-community/NixOS-WSL/tarball/refs/tags/2611.7.3",
       "hash": "sha256-+V15lOCQ1fD8GX5Q8o+tsCjACHNgODwRrydpHY5HMII="
     },
+    "agentic-skills": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "oahlen",
+        "repo": "agentic-skills"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "fe08fac55cc40f7428abf18e422631fd00f2c2b7",
+      "url": "https://github.com/oahlen/agentic-skills/archive/fe08fac55cc40f7428abf18e422631fd00f2c2b7.tar.gz",
+      "hash": "sha256-UowdqBvCJT3tv4wibiODeGi2EI2jChDWxt0w5tbVbL0="
+    },
+    "base16-theme": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "oahlen",
+        "repo": "base16.tmTheme"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "83fe109c88668d1ae78851fa66c1c06957d82c52",
+      "url": "https://github.com/oahlen/base16.tmTheme/archive/83fe109c88668d1ae78851fa66c1c06957d82c52.tar.gz",
+      "hash": "sha256-1L9m48twPsBAVCmWnxggFjiLgDDHJz92lNfW+UBtTxs="
+    },
     "microvm": {
       "type": "Git",
       "repository": {
@@ -28,6 +54,19 @@
       "revision": "b3d2faec8b67921d5ddbd424c52bef040f5d17d7",
       "url": "https://github.com/microvm-nix/microvm.nix/archive/b3d2faec8b67921d5ddbd424c52bef040f5d17d7.tar.gz",
       "hash": "sha256-fFQUHk4pH4UgU3KfdW5+FxER3kft7UjLhJDoO3Me0RA="
+    },
+    "neovim": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "oahlen",
+        "repo": "neovim"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "1132656d1b8476b58004a749848c360b587b9c6a",
+      "url": "https://github.com/oahlen/neovim/archive/1132656d1b8476b58004a749848c360b587b9c6a.tar.gz",
+      "hash": "sha256-d8nfwKmfXcazorZc4p8fcjhwlzVwAt0k5KX3QOmeD3E="
     },
     "nix-heim": {
       "type": "Git",
