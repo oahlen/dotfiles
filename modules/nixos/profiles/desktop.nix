@@ -35,13 +35,6 @@ in
       firefox.enable = true;
     };
 
-    environment.systemPackages = with pkgs; [
-      adwaita-icon-theme
-      libnotify
-      nautilus
-      xdg-utils
-    ];
-
     # Add hardcoded /bin/bash for compatibility reasons
     systemd.tmpfiles.rules = [
       "L+ /bin/bash - - - - ${pkgs.bashInteractive}/bin/bash"

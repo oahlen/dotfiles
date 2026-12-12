@@ -42,9 +42,13 @@ in
     };
 
     environment.systemPackages = with pkgs; [
+      adwaita-icon-theme
       hyprpicker
+      libnotify
+      luciole
       wf-recorder
       wl-clipboard
+      xdg-utils
     ];
   };
 }
