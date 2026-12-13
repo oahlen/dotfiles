@@ -18,7 +18,7 @@ in
     hardware = {
       graphics = {
         enable = true;
-        enable32Bit = true; # Required by some more modern games like The Witcher 3
+        enable32Bit = false;
       };
 
       uinput.enable = true; # Virtual gamepad support
