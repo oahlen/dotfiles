@@ -27,7 +27,7 @@ in
     services = {
       gvfs.enable = true;
       power-profiles-daemon.enable = true;
-      tumbler.enable = true;
+      speechd.enable = config.services.orca.enable;
     };
 
     programs = {

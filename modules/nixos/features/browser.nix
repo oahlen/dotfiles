@@ -104,6 +104,8 @@ in
         };
       };
 
+      firefox.wrapperConfig.speechSynthesisSupport = false;
+
       firefox.policies = {
         # Account & sync
         DisableAccounts = true;
