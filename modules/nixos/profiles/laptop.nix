@@ -13,6 +13,10 @@ in
   config = lib.mkIf cfg.enable {
     profiles.desktop.enable = true; # Laptop profile is a superset of the desktop profile
 
+    features = {
+      wireless.enable = true;
+    };
+
     powerManagement.powertop.enable = true;
 
     services = {

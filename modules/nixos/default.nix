@@ -14,6 +14,7 @@
     ./features/tailscale.nix
     ./features/virtualisation.nix
     ./features/window-manager.nix
+    ./features/wireless.nix
     ./features/yubikey.nix
 
     ./profiles/desktop.nix
