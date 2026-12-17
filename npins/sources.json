@@ -51,9 +51,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "b3d2faec8b67921d5ddbd424c52bef040f5d17d7",
-      "url": "https://github.com/microvm-nix/microvm.nix/archive/b3d2faec8b67921d5ddbd424c52bef040f5d17d7.tar.gz",
-      "hash": "sha256-fFQUHk4pH4UgU3KfdW5+FxER3kft7UjLhJDoO3Me0RA="
+      "revision": "c6b40aba8af7524390a4010e403786e6215ac9e6",
+      "url": "https://github.com/microvm-nix/microvm.nix/archive/c6b40aba8af7524390a4010e403786e6215ac9e6.tar.gz",
+      "hash": "sha256-z6iS3gawT+X1deq0xGuvsC/CPSCrfWxQ0pFCUDlQHuU="
     },
     "neovim": {
       "type": "Git",
@@ -64,9 +64,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "1132656d1b8476b58004a749848c360b587b9c6a",
-      "url": "https://github.com/oahlen/neovim/archive/1132656d1b8476b58004a749848c360b587b9c6a.tar.gz",
-      "hash": "sha256-d8nfwKmfXcazorZc4p8fcjhwlzVwAt0k5KX3QOmeD3E="
+      "revision": "6923d5ee95920832ed83673219b056e1cf55f053",
+      "url": "https://github.com/oahlen/neovim/archive/6923d5ee95920832ed83673219b056e1cf55f053.tar.gz",
+      "hash": "sha256-QFSdL1tJKfWWg6vVYUIMAXv8ciDFAuqFOHdGtcPIpG4="
     },
     "nix-heim": {
       "type": "Git",
@@ -85,8 +85,8 @@
       "type": "Channel",
       "name": "nixos-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.xz",
-      "hash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk="
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.xz",
+      "hash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds="
     }
   },
   "version": 8
