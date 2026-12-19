@@ -13,6 +13,7 @@ in
   config = lib.mkIf cfg.enable {
     home.packages = with pkgs; [
       heroic
+      limo
       mangohud
     ];
 
@@ -25,6 +26,7 @@ in
         "vram"
         "cpu_temp"
         "cpu_power"
+        "fps_limit=100"
       ];
 
       # Fixes for audio crackling
